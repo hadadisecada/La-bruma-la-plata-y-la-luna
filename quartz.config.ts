@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "es-ES", // Cambiado a Español
-    baseUrl: "quartz.jzhao.xyz",
+    baseUrl: "hadadisecada.github.io/La-bruma-la-plata-y-la-luna",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
