@@ -23,7 +23,9 @@ h1, h2, h3 {
 /* Esta regla solo afecta a la página principal (index) */
 body[data-slug="index"] .page-header h1 {
   /* 1. Carga tu imagen PNG desde la carpeta static */
-  background-image: url("/static/banner.png");
+  /* En quartz/styles/custom.scss */
+
+background-image: url("/La-bruma-la-plata-y-la-luna/static/banner.png");
   
   /* 2. Ajustes para que se vea completa (sin recortar las calaveras) */
   background-position: center;
