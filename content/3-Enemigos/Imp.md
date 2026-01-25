@@ -1,0 +1,7 @@
+
+```statblock
+creature: Imp
+```
+
+
+

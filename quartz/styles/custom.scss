@@ -1,3 +1,44 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+/* =========================================
+   MEJORAS DE LECTURA (Párrafos y Títulos)
+   ========================================= */
+p {
+  margin-bottom: 1.5rem; /* Más aire entre párrafos */
+  line-height: 1.8;      /* Altura de línea para facilitar lectura */
+  text-align: justify;   /* Texto justificado */
+}
+
+h1, h2, h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* =========================================
+   BANNER DE PORTADA (Solo en Inicio)
+   ========================================= */
+
+/* Esta regla solo afecta a la página principal (index) */
+body[data-slug="index"] .page-header h1 {
+  /* 1. Carga tu imagen PNG desde la carpeta static */
+  background-image: url("/static/banner.png");
+  
+  /* 2. Ajustes para que se vea completa (sin recortar las calaveras) */
+  background-position: center;
+  background-size: contain; /* 'contain' muestra la imagen entera */
+  background-repeat: no-repeat;
+  
+  /* 3. Altura del banner */
+  /* Ajusta este valor si ves la imagen muy chica o muy grande */
+  height: 250px; 
+  width: 100%;
+  
+  /* 4. Ocultar el texto "Grimorio" pero mantener el espacio */
+  color: transparent; 
+  
+  /* Márgenes para que no quede pegado al contenido */
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}

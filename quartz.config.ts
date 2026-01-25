@@ -8,14 +8,14 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
+    pageTitle: "La Bruma, la Plata y la Luna", // Puedes cambiar este nombre por el de tu campaña
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
-    locale: "en-US",
+    locale: "es-ES", // Cambiado a Español
     baseUrl: "quartz.jzhao.xyz",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
@@ -23,8 +23,8 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
-        body: "Source Sans Pro",
+        header: "Libre Baskerville", // Fuente elegante para títulos (estilo libro antiguo)
+        body: "Lato",                // Fuente limpia para lectura
         code: "IBM Plex Mono",
       },
       colors: {
@@ -40,14 +40,14 @@ const config: QuartzConfig = {
           textHighlight: "#fff23688",
         },
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
+          light: "#161618",      // Fondo: Negro Obsidiana
+          lightgray: "#393639",  // Bordes: Gris oscuro
+          gray: "#adadad",       // Metadata: Plata opaca
+          darkgray: "#d4d4d4",   // Texto: Plata brillante
+          dark: "#ff5252",       // Títulos: Rojo Sangre
+          secondary: "#c92a2a",  // Enlaces: Rojo Carmesí
+          tertiary: "#84a59d",   // Hover: Cyan espectral (mantenido)
+          highlight: "rgba(201, 42, 42, 0.15)", // Resaltado rojo suave
           textHighlight: "#b3aa0288",
         },
       },
@@ -67,7 +67,8 @@ const config: QuartzConfig = {
         keepBackground: false,
       }),
       Plugin.ObsidianFlavoredMarkdown({ enableInHtmlEmbed: false }),
-      Plugin.GitHubFlavoredMarkdown(),
+      // AQUI ESTA EL ARREGLO DE LOS ENTERS:
+      Plugin.GitHubFlavoredMarkdown({ enableHardBreaks: true }),
       Plugin.TableOfContents(),
       Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
       Plugin.Description(),
@@ -93,5 +94,4 @@ const config: QuartzConfig = {
     ],
   },
 }
-
 export default config
